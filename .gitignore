@@ -171,3 +171,4 @@ cython_debug/
 .pypirc
 Galaxy10_DECals.h5
 vit_output
+/anaconda_projects
