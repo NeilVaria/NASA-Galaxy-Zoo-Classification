@@ -169,3 +169,5 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+Galaxy10_DECals.h5
+vit_output
