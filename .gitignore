@@ -172,3 +172,6 @@ cython_debug/
 Galaxy10_DECals.h5
 vit_output
 /anaconda_projects
+/vit_output_level1
+/vit_output_level2
+/vit_output_smooth_level2
