@@ -175,3 +175,6 @@ vit_output
 /vit_output_level1
 /vit_output_level2
 /vit_output_smooth_level2
+/vit_output_edgeon_level3
+/vit_output_smooth_level3
+/vit_output_spiral_level3
