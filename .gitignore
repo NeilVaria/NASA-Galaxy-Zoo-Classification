@@ -178,3 +178,11 @@ vit_output
 /vit_output_edgeon_level3
 /vit_output_smooth_level3
 /vit_output_spiral_level3
+
+# Local Galaxy10 training runs and coursework exports
+/vit_level*/
+/vit_*_level3/
+/vit_output_*/
+/*_training_history.png
+/F135093/
+/F135093_24COC102.zip
