@@ -186,3 +186,9 @@ vit_output
 /*_training_history.png
 /F135093/
 /F135093_24COC102.zip
+
+# Superseded Galaxy Zoo notebooks
+/galaxy_zoo.ipynb
+/galaxy_zoo-Copy1.ipynb
+/galaxy_zoo load.ipynb
+/galaxy_zoo_vit_classifier.ipynb

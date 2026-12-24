@@ -16,7 +16,7 @@ Can you tell whether a spiral galaxy has a bar running through its centre? Befor
 
 ## Introduction
 
-In [this tutorial](galaxy_zoo.ipynb), I split the task of classifying galaxies into a series of smaller questions. Each answer determines which model sees the image next. Five models work together to predict one of ten classes, achieving **83.7% accuracy** on 3,548 test images.
+In [this tutorial](galaxy_zoo_classification.ipynb), I split the task of classifying galaxies into a series of smaller questions. Each answer determines which model sees the image next. Five models work together to predict one of ten classes, achieving **83.7% accuracy** on 3,548 test images.
 
 ## Data Pre-processing
 
@@ -50,11 +50,11 @@ The distinction between training and testing matters here. During training we kn
 
 ![Confusion matrix showing the fraction of each true class assigned to each predicted class](docs/figures/confusion-matrix.png)
 
-The models correctly identified **95.7%** of edge-on galaxies with a bulge, but only **30.1%** of disturbed galaxies. Once a disturbed galaxy passes through Level 1 undetected, none of the later models can recover that label. The [notebook](galaxy_zoo.ipynb) compares disturbed galaxies with loose spirals side by side to explore why they're difficult to tell apart.
+The models correctly identified **95.7%** of edge-on galaxies with a bulge, but only **30.1%** of disturbed galaxies. Once a disturbed galaxy passes through Level 1 undetected, none of the later models can recover that label. The [notebook](galaxy_zoo_classification.ipynb) compares disturbed galaxies with loose spirals side by side to explore why they're difficult to tell apart.
 
 ## Running the Notebook
 
-To explore the results without training the models, open [galaxy_zoo.ipynb](galaxy_zoo.ipynb) and view the saved outputs.
+To explore the results without training the models, open [galaxy_zoo_classification.ipynb](galaxy_zoo_classification.ipynb) and view the saved outputs.
 
 To train the models yourself, download `Galaxy10_DECals.h5` from [astroNN](https://astronn.readthedocs.io/en/latest/galaxy10.html) and place it alongside the notebook. From the repository directory, create a fresh environment with Conda.
 
@@ -62,7 +62,7 @@ To train the models yourself, download `Galaxy10_DECals.h5` from [astroNN](https
 conda create -n galaxy-zoo python=3.11 -y
 conda activate galaxy-zoo
 python -m pip install torch==2.6.0 torchvision==0.21.0 transformers==4.49.0 accelerate==1.4.0 jupyterlab numpy pandas h5py pillow scipy scikit-learn seaborn matplotlib tqdm
-jupyter lab galaxy_zoo.ipynb
+jupyter lab galaxy_zoo_classification.ipynb
 ```
 
 Run the cells in order. The first run downloads the pre-trained weights from Hugging Face. A GPU is recommended for training. The notebook saves the five fine-tuned models locally.
